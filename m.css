@@ -1,0 +1,27 @@
+ body {
+        
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background:linear-gradient(135deg, #667eea, #764ba2);
+        font-family: Arial, sans-serif;
+    }
+
+    .player {
+        background: white;
+        padding: 20px;
+        width: 300px;
+        text-align: center;
+        border-radius: 10px;
+    }
+
+    .controls button {
+        padding: 10px;
+        margin: 5px;
+        cursor: pointer;
+    }
+
+    input[type="range"] {
+        width: 100%;
+    }
